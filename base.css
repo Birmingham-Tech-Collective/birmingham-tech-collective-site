@@ -45,7 +45,7 @@ ul, ol { list-style: none; padding: 0; }
 
   --maxw: 1120px;
   --maxw-narrow: 720px;
-  --maxw-measure: 760px;
+  --maxw-measure: 720px;
 
   --t-fast: 120ms ease;
   --t-base: 180ms ease;

@@ -200,7 +200,7 @@ a.link, .measure a:not(.btn):not(.arrow-link):not(.brand) { text-underline-offse
   padding-bottom: var(--space-3); border-bottom: 1px dashed var(--color-border-strong);
 }
 .card__file .slash { color: var(--color-accent); }
-.card h3 { margin-bottom: var(--space-3); }
+.card-title { font-size: var(--text-xl); letter-spacing: -0.03em; margin-bottom: var(--space-3); }
 .card p { color: var(--color-text-muted); line-height: 1.7; }
 .card--lead { grid-column: 1 / -1; }
 @media (min-width: 760px) {
@@ -389,5 +389,9 @@ a.link, .measure a:not(.btn):not(.arrow-link):not(.brand) { text-underline-offse
 #greet-line { color: var(--color-accent); }
 
 /* utilities */
+.mt-5 { margin-top: var(--space-5); }
 .mt-6 { margin-top: var(--space-6); }
 .mt-8 { margin-top: var(--space-8); }
+.ml-auto { margin-left: auto; }
+.inline-block { display: inline-block; }
+.text-muted { color: var(--color-text-muted); }

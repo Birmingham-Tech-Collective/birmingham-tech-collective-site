@@ -1,15 +1,28 @@
 /* app.js — Birmingham Tech Collective v2
-   Theme toggle (in-memory), mobile nav with focus trap, accessible form,
-   and the Konami-code developer easter egg. No localStorage (sandbox blocks it). */
+   Theme toggle (persisted to localStorage), mobile nav with focus trap,
+   accessible form, and the Konami-code developer easter egg. */
 (function () {
   'use strict';
   var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------------- Theme toggle (session-only, in-memory) ---------------- */
+  /* ---------------- Theme toggle (persisted) ---------------- */
   var html = document.documentElement;
   var systemDark = window.matchMedia('(prefers-color-scheme: dark)');
-  var currentTheme = systemDark.matches ? 'dark' : 'light';
+  var STORAGE_KEY = 'btc-theme';
+  var stored = readStoredTheme();
+  var manualSet = stored !== null;
+  var currentTheme = stored || html.getAttribute('data-theme') || (systemDark.matches ? 'dark' : 'light');
   applyTheme(currentTheme);
+
+  function readStoredTheme() {
+    try {
+      var t = localStorage.getItem(STORAGE_KEY);
+      return (t === 'light' || t === 'dark') ? t : null;
+    } catch (e) { return null; }
+  }
+  function storeTheme(theme) {
+    try { localStorage.setItem(STORAGE_KEY, theme); } catch (e) {}
+  }
 
   function applyTheme(theme) {
     currentTheme = theme;
@@ -29,12 +42,11 @@
   }
   document.querySelectorAll('[data-theme-toggle]').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      applyTheme(currentTheme === 'dark' ? 'light' : 'dark');
+      var next = currentTheme === 'dark' ? 'light' : 'dark';
+      manualSet = true;
+      applyTheme(next);
+      storeTheme(next);
     });
-  });
-  var manualSet = false;
-  document.querySelectorAll('[data-theme-toggle]').forEach(function (b) {
-    b.addEventListener('click', function () { manualSet = true; });
   });
   systemDark.addEventListener('change', function (e) {
     if (!manualSet) applyTheme(e.matches ? 'dark' : 'light');

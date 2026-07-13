@@ -8,11 +8,13 @@
   <meta property="og:title" content="The platform — Birmingham Tech Collective">
   <meta property="og:description" content="Projects built by Birmingham Tech Collective, including DeafSocial — an events app for the deaf community, built to reduce isolation.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://birminghamtech.collective/the-platform.html">
+  <meta property="og:url" content="https://birminghamtechcollective.org/the-platform.html">
+  <link rel="canonical" href="https://birminghamtechcollective.org/the-platform.html">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>(function(){try{var t=localStorage.getItem('btc-theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
   <link rel="stylesheet" href="./base.css">
   <link rel="stylesheet" href="./style.css">
 </head>
@@ -67,13 +69,13 @@
         <ul class="mission-grid" role="list">
           <li class="card reveal">
             <p class="card__file">// deafsocial<span class="slash">.</span>co.uk</p>
-            <h2>DeafSocial</h2>
+            <h2 class="card-title">DeafSocial</h2>
             <p>An events app for the deaf community, built to reduce isolation by making it easy to find, join, and host BSL-friendly local events.</p>
             <a class="arrow-link" href="https://deafsocial.co.uk" target="_blank" rel="noopener noreferrer">Visit deafsocial.co.uk <span aria-hidden="true">&rarr;</span></a>
           </li>
           <li class="card reveal">
             <p class="card__file">// next<span class="slash">.</span>project</p>
-            <h2>Coming soon&hellip;</h2>
+            <h2 class="card-title">Coming soon&hellip;</h2>
             <p>We're scoping our next community build. If you run a group that needs software, we'd like to hear from you.</p>
             <a class="arrow-link" href="./contact.html" aria-label="Contact">Get in touch <span aria-hidden="true">&rarr;</span></a>
           </li>
@@ -84,8 +86,9 @@
     <section class="section-tight">
       <div class="container">
         <p class="eyebrow"><span class="gt">//</span> 03 — open source</p>
+        <h2 class="sr-only">Open source</h2>
         <div class="cli-block">
-          <div class="cli-block__bar"><span class="dot3"></span><span class="dot3"></span><span class="dot3"></span><span style="margin-left:auto">platform status</span></div>
+          <div class="cli-block__bar"><span class="dot3"></span><span class="dot3"></span><span class="dot3"></span><span class="ml-auto">platform status</span></div>
           <div class="cli-block__body">
             <div><span class="prompt">$</span> <span class="cmd">git log --oneline --all</span></div>
             <div class="cli-row"><span class="sym sym-ok">&#10003;</span><span>repository public on GitHub</span></div>
@@ -94,7 +97,7 @@
             <div class="cli-row"><span class="sym sym-no">&#10007;</span><span>accepting event listings yet</span></div>
           </div>
         </div>
-        <p style="margin-top:var(--space-6)"><a class="arrow-link" href="https://github.com/birmingham-tech-collective" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">&rarr;</span></a></p>
+        <p class="mt-6"><a class="arrow-link" href="https://github.com/birmingham-tech-collective" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">&rarr;</span></a></p>
       </div>
     </section>
   </main>

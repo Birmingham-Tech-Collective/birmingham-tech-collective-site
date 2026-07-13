@@ -6,9 +6,20 @@ Website for Birmingham Tech Collective CIC — a community-led initiative suppor
 
 Pure HTML5, CSS, and vanilla JavaScript — no build step, no dependencies.
 
-- **Fonts:** Geist & Geist Mono via Google Fonts
-- **Forms:** [Formspree](https://formspree.io) (contact form)
+- **Fonts:** Epilogue & DM Mono via Google Fonts
+- **Forms:** [Web3Forms](https://web3forms.com) (contact form)
 - **Hosting:** GitHub Pages
+
+## Pages
+
+- `index.html` — Home
+- `what-we-do.html` — What we do
+- `the-platform.html` — The platform
+- `for-students.html` — For students
+- `for-funders.html` — For funders & partners
+- `about.html` — About
+- `contact.html` — Contact
+- `accessibility.html`, `privacy.html` — supporting pages
 
 ## Development
 
@@ -24,11 +35,11 @@ npx serve .
 
 ## Deployment
 
-Pushes to `main` automatically deploy to GitHub Pages via the workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml).
+The site is served directly by GitHub Pages from the `main` branch — there is no build step or deploy workflow. Pushing to `main` updates the live site.
 
 **First-time setup:**
 1. Go to **Settings → Pages** in your GitHub repo
-2. Set **Source** to `GitHub Actions`
+2. Set **Source** to `Deploy from a branch`, branch `main` / root
 
 ## Before launch
 

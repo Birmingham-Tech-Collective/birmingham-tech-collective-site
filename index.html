@@ -8,11 +8,13 @@
   <meta property="og:title" content="Birmingham Tech Collective — accessible software, built with the community">
   <meta property="og:description" content="Birmingham Tech Collective is a not-for-profit forming as a CIC. We build accessible software with our community, train new developers, and teach tech literacy plainly.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://birminghamtech.collective/index.html">
+  <meta property="og:url" content="https://birminghamtechcollective.org/index.html">
+  <link rel="canonical" href="https://birminghamtechcollective.org/">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>(function(){try{var t=localStorage.getItem('btc-theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
   <link rel="stylesheet" href="./base.css">
   <link rel="stylesheet" href="./style.css">
 </head>
@@ -89,17 +91,17 @@
         <ul class="mission-grid" role="list">
           <li class="card card--lead reveal">
             <p class="card__file">// platform<span class="slash">.</span>ts</p>
-            <h3>Software for the community</h3>
+            <h2 class="card-title">Software for the community</h2>
             <p>We design and build tools with community organisations in Birmingham, starting with a community events platform. Accessibility is baked in from the first commit, not bolted on at the end.</p>
           </li>
           <li class="card reveal">
             <p class="card__file">// students<span class="slash">.</span>md</p>
-            <h3>A way in for new developers</h3>
+            <h2 class="card-title">A way in for new developers</h2>
             <p>Real open-source experience, mentorship, and credit for the work. We partner with Birmingham City University, Aston, and the University of Birmingham on final-year project briefs.</p>
           </li>
           <li class="card reveal">
             <p class="card__file">// literacy<span class="slash">.</span>org</p>
-            <h3>Tech literacy, plainly explained</h3>
+            <h2 class="card-title">Tech literacy, plainly explained</h2>
             <p>Short, no-jargon sessions for people who feel left behind by everyday technology. We currently work with a deaf community group in Birmingham.</p>
           </li>
         </ul>
@@ -123,7 +125,7 @@
       <div class="container">
         <p class="eyebrow"><span class="gt">//</span> 04 — status</p>
         <div class="cli-block">
-          <div class="cli-block__bar"><span class="dot3"></span><span class="dot3"></span><span class="dot3"></span><span style="margin-left:auto">btc status</span></div>
+          <div class="cli-block__bar"><span class="dot3"></span><span class="dot3"></span><span class="dot3"></span><span class="ml-auto">btc status</span></div>
           <div class="cli-block__body">
             <div><span class="prompt">$</span> <span class="cmd">btc status --as-of=june-2026</span></div>
             <div class="cli-row"><span class="sym sym-ok">&#10003;</span><span>forming as a CIC</span></div>

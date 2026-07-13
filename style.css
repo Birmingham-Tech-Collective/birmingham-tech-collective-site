@@ -10,6 +10,7 @@
 .section { padding-block: var(--space-9); }
 .section-tight { padding-block: var(--space-8); }
 .page-head { padding-block: var(--space-8) var(--space-6); }
+.page-head h1 { margin-bottom: var(--space-5); }
 
 .sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
